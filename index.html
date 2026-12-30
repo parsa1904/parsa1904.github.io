@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تولدت مبارک خاله منیره</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="excel-view" class="view active">
+    <div class="ribbon">
+      <div class="ribbon-tabs">
+        <span class="tab active">فایل</span>
+        <span class="tab">خانه</span>
+        <span class="tab">درج</span>
+        <span class="tab">فرمول‌ها</span>
+        <span class="tab">داده‌ها</span>
+        <span class="tab">بازبینی</span>
+        <span class="tab">نمایش</span>
+      </div>
+      <div class="ribbon-tools">
+        <div class="tool-group">
+          <span class="tool">📋</span>
+          <span class="tool">✂️</span>
+          <span class="tool">📄</span>
+        </div>
+        <div class="tool-group">
+          <span class="tool bold">B</span>
+          <span class="tool italic">I</span>
+          <span class="tool underline">U</span>
+        </div>
+        <div class="tool-group">
+          <span class="tool">⊞</span>
+          <span class="tool">≡</span>
+          <span class="tool">≈</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="formula-bar">
+      <div class="cell-ref" id="cell-ref">A1</div>
+      <div class="formula-input" id="formula-input">=TODAY()</div>
+    </div>
+
+    <div class="sheet-container">
+      <table class="sheet" id="sheet">
+        <thead>
+          <tr>
+            <th class="corner"></th>
+            <th>A</th>
+            <th>B</th>
+            <th>C</th>
+            <th>D</th>
+            <th>E</th>
+          </tr>
+        </thead>
+        <tbody id="sheet-body"></tbody>
+      </table>
+    </div>
+
+    <div class="status-bar">
+      <span id="status-text">آماده</span>
+      <span>Sheet1</span>
+      <span>100%</span>
+    </div>
+  </div>
+
+  <div id="celebration-view" class="view">
+    <div class="celebration-content">
+      <div class="emoji-top">🎂</div>
+      <h1 class="birthday-title">تولدت مبارک!</h1>
+      <h2 class="birthday-name">خاله منیره عزیز</h2>
+      <div class="photo-frame" id="photo-frame"></div>
+      <p class="birthday-message" id="birthday-message"></p>
+      <div class="signature">با عشق — پارسا ❤️</div>
+      <button id="replay-btn" class="replay-btn">دوباره ببین 🎉</button>
+    </div>
+    <canvas id="confetti-canvas"></canvas>
+    <audio id="bg-music" loop preload="auto">
+      <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
